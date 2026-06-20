@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "marala",
+	"version": "${version}",
+	"name": "marala",
+	"description": "GUGUGAGA",
+	"authors": [
+		"RKS!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/marala/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.marala.Marala"
+		],
+		"fabric-datagen": [
+			"com.marala.MaralaDataGenerator"
+		]
+	},
+	"mixins": [
+		"marala.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.6",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
